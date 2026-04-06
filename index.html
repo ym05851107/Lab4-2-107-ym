@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>科技新闻资讯页面</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft Yahei", sans-serif;
+}
+
+a{text-decoration:none;color:#333;}
+a:hover{color:#0066cc;}
+a:visited{color:#da3939;}
+
+.container {
+    width: 1100px;
+    margin: 30px auto;
+    border: 1px solid #e0e0e0;
+    padding: 25px;
+    background: #fafbfc;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.breadcrumb {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.breadcrumb .channel {
+    background: #26bda7;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #f0f0f0;
+    margin: 20px 0;
+}
+
+.content {
+    overflow: hidden;
+}
+
+.left-news {
+    width: 55%;
+    float: left;
+}
+
+.news-item {
+    margin-bottom: 35px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #f0f0f0;
+}
+
+.news-item h4 {
+    font-size: 17px;
+    margin-bottom: 12px;
+    font-weight: bold;
+    color: #222;
+}
+
+.news-img {
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.news-img img {
+    width: 48%;
+    height: 140px;
+    float: left;
+    margin-right: 4%;
+    border: 1px solid #e0e0e0;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.news-img img:last-child {
+    margin-right: 0;
+}
+
+.author {
+    font-size: 13px;
+    color: #888;
+    clear: both;
+}
+
+.right-hot {
+    width: 40%;
+    float: right;
+}
+
+.right-hot h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #333;
+    border-left: 4px solid #26bda7;
+    padding-left: 10px;
+}
+
+.hot-item {
+    margin-bottom: 25px;
+}
+
+.hot-item a {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.hot-item img {
+    width: 90%;
+    height: 160px;
+    border: 1px solid #e0e0e0;
+    object-fit: cover;
+    border-radius: 6px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="breadcrumb">
+        频道 <span class="channel">科技</span> &gt; 太空探测
+    </div>
+
+    <hr>
+
+    <div class="content">
+        <div class="left-news">
+            <div class="news-item">
+                <h4>飞行了200多亿公里的旅行者1号，为何不会撞上小行星</h4>
+                <div class="news-img">
+                    <img src="https://picsum.photos/300/120?1" alt="旅行者1号探测器">
+                    <img src="https://picsum.photos/300/120?2" alt="外太空景象">
+                </div>
+                <div class="author">每日资讯 刚刚 ·关注</div>
+            </div>
+
+            <div class="news-item">
+                <h4>欧洲探测器从4亿公里外传回多张照片</h4>
+                <div class="news-img">
+                    <img src="https://picsum.photos/300/120?3" alt="欧洲探测器">
+                    <img src="https://picsum.photos/300/120?4" alt="星球照片">
+                </div>
+                <div class="author">百日读记 2分钟前 ·关注</div>
+            </div>
+
+            <div class="news-item">
+                <h4>为什么太空没有氧气，陨石仍然能够燃烧</h4>
+                <div class="news-img">
+                    <img src="https://picsum.photos/300/120?5" alt="陨石燃烧">
+                    <img src="https://picsum.photos/300/120?6" alt="大气层摩擦">
+                </div>
+                <div class="author">通晓社会 5分钟前 ·关注</div>
+            </div>
+        </div>
+
+        <div class="right-hot">
+            <h3>热文推荐</h3>
+
+            <div class="hot-item">
+                <a href="https://www.cn-healthcare.com/articlewm/20230616/content-1566343.html" target="_blank">研究表明：人类的自然寿命为120岁</a>
+                <img src="https://picsum.photos/400/150?7" alt="人类寿命研究">
+            </div>
+
+            <div class="hot-item">
+                <a href="https://www.sohu.com/a/950922587_174933" target="_blank">白墙脏了不用重新刷，一个窍门擦干净</a>
+                <img src="https://picsum.photos/400/150?8" alt="清洁白墙小技巧">
+            </div>
+
+            <div class="hot-item">
+                <a href="https://www.douyin.com/video/7414801729620905255" target="_blank">俗语“八月十二用一宝，四季无烦恼”</a>
+                <img src="https://picsum.photos/400/150?9" alt="传统民俗俗语">
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
